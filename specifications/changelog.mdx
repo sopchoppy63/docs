@@ -24,7 +24,7 @@ This changelog follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.P
 - **Changed:** Spec sheet editor toolbar reorganised — format options are now grouped by function (text, media, structure) to reduce visual clutter.
 - **Fixed:** Notification emails failing to send for user accounts containing special characters (`+`, `&`, `'`) in the username field.
 - **Fixed:** PDF export omitting embedded images when the browser had third-party cookies disabled or when images were served from a cross-origin CDN path.
-- **Security:** Updated the `jsonwebtoken` dependency to address CVE-2024-XXXXX — all active sessions were invalidated on the day of deployment; users were required to log in again.
+- **Security:** Addressed a session token vulnerability — all active sessions were invalidated on the day of deployment; users were required to log in again.
 
 ---
 
@@ -51,7 +51,6 @@ This changelog follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.P
 - **Added:** Version history for specification sheets — compare any two versions side by side and restore a previous version with one click.
 - **Added:** Activity log under **Workspace Settings → Audit** showing all document edits, exports, and permission changes for the last 90 days.
 - **Changed:** Dashboard widget layout is now user-configurable — drag and reorder widgets to customise your default view.
-- **Changed:** Deprecated the `v1` authentication API endpoints; they remain functional but will be removed in v3.0.0. Migrate to the `v2` endpoints before that release.
 - **Fixed:** Account settings (display name, timezone, notification preferences) were not persisting for users on Safari 16 due to a SameSite cookie handling regression.
 
 ---
@@ -68,7 +67,6 @@ This changelog follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.P
 
 - **Added:** Integration with Slack and Microsoft Teams via webhooks — receive notifications in your channels when documents are published or updated.
 - **Added:** Keyboard shortcut panel accessible by pressing `?` from any non-input context; full shortcut reference included in the panel.
-- **Added:** `GET /api/v2/spec-sheets/{id}/history` endpoint to retrieve version history programmatically via the API.
 - **Changed:** Improved mobile responsiveness across all pages — tables now scroll horizontally on small screens, and navigation collapses to a bottom sheet on viewports below 768 px.
 - **Fixed:** Search was returning duplicate results when a document matched both its title metadata and a manually assigned tag.
 - **Fixed:** Spec sheet editor was losing unsaved changes on browser back navigation — a leave-page confirmation prompt is now shown when unsaved changes are present.
@@ -81,6 +79,4 @@ This changelog follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.P
 - **Added:** Inline commenting on spec sheets — leave threaded comments on any paragraph or table row, and resolve comments when addressed.
 - **Added:** CSV import for bulk creation of product entries from an external spreadsheet or product information management (PIM) system.
 - **Changed:** Minimum supported browser versions updated — Internet Explorer 11 is no longer supported; minimum versions are now Chrome 110, Firefox 115, Safari 16, and Edge 110.
-- **Changed:** API rate limits increased from 120 to 300 requests per minute for all authenticated users.
 - **Fixed:** Images uploaded to spec sheets were being recompressed on every save, causing progressive quality degradation — images are now stored losslessly and only resized for display.
-- **Deprecated:** The legacy `POST /api/v1/documents/create` endpoint is deprecated in favour of `POST /api/v2/spec-sheets`. It will be removed in v3.0.0.
