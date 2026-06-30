@@ -1,0 +1,39 @@
+---
+title: "Release Notes: Latest Product Updates"
+sidebarTitle: "Release Notes"
+description: "Summarized release notes for recent product updates, new documentation additions, and changes to specification sheets across the platform."
+---
+
+Release notes give you a concise, human-readable summary of what changed in each version of the platform — including new features, improvements to existing functionality, and bug fixes. Each entry below covers a named release. For a granular, version-by-version breakdown that includes every patch release, see the [Full Changelog](/specifications/changelog). To receive notifications when a new release is published, follow the products you care about from your account dashboard.
+
+<AccordionGroup>
+  <Accordion title="v2.4.0 — December 2024">
+    - **New:** Performance dashboard with real-time metrics, giving you a live view of document views, export activity, and user engagement across your workspace.
+    - **New:** Bulk export for specification sheets now supports both PDF and Markdown formats — select multiple sheets from the library and download them as a single archive.
+    - **Improved:** Search now supports filtering by product category, making it easier to narrow results when working across large catalogues.
+    - **Fixed:** Notification emails were failing to send for accounts with special characters (such as `+` or `&`) in their usernames — this is now resolved.
+    - **Fixed:** PDF export was missing embedded images on certain Chromium-based browsers when the user had third-party cookies disabled.
+  </Accordion>
+
+  <Accordion title="v2.3.0 — October 2024">
+    - **New:** Team collaboration features including role-based access control (Admin, Editor, Viewer), workspace invitations, and shared views for joint review workflows.
+    - **New:** Version history for specification sheets — review, compare, and restore previous versions of any spec sheet directly from the document toolbar.
+    - **Improved:** Dashboard loading time reduced by approximately 40% through server-side rendering optimisations and deferred loading of non-critical widgets.
+    - **Fixed:** Account settings changes (display name, notification preferences, timezone) were not persisting for users on Safari 16 — this issue is now resolved.
+  </Accordion>
+
+  <Accordion title="v2.2.0 — August 2024">
+    - **New:** Integration with Slack and Microsoft Teams — connect your workspace to receive real-time notifications when spec sheets are published or updated.
+    - **New:** Keyboard shortcut panel — press `?` from anywhere in the application to view the full list of available shortcuts.
+    - **Improved:** Mobile responsiveness improved across all pages, with particular attention to tables, navigation menus, and the spec sheet editor on small screens.
+    - **Fixed:** Search was returning duplicate results when a document matched both its title and a tag — deduplication logic is now applied before results are rendered.
+  </Accordion>
+</AccordionGroup>
+
+<Tip>
+  Follow individual products from their spec sheet pages to get notified by email whenever their documentation or specifications are updated. Go to any spec sheet and select **Follow this product** from the actions menu.
+</Tip>
+
+<Card title="Full Changelog" icon="clock-rotate-left" href="/specifications/changelog">
+  View the complete history of all changes and updates.
+</Card>

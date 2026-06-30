@@ -1,0 +1,52 @@
+---
+title: "Connecting Third-Party Integrations"
+sidebarTitle: "Integrations"
+description: "Connect, manage, and disconnect third-party services like Slack, Microsoft Teams, Google Drive, and Zapier to extend the platform's capabilities."
+---
+
+Integrations let you connect the platform to the tools your team already uses, so information flows where you need it without manual copying or context-switching. You can push product update alerts to a Slack channel, share spec sheets through Microsoft Teams, sync documentation assets with Google Drive, or automate workflows with Zapier. Each integration is authorized through a secure OAuth flow and can be revoked at any time from your account settings.
+
+## Available integrations
+
+<CardGroup cols={2}>
+  <Card title="Slack" icon="slack" iconType="brand" href="#">
+    Send product update alerts and guide notifications directly to any Slack channel or direct message.
+  </Card>
+  <Card title="Microsoft Teams" icon="microsoft" iconType="brand" href="#">
+    Post spec sheet changes and new guide announcements to Teams channels to keep your whole org aligned.
+  </Card>
+  <Card title="Google Drive" icon="google" iconType="brand" href="#">
+    Sync exported guides and specification sheets to a designated Google Drive folder automatically.
+  </Card>
+  <Card title="Zapier" icon="bolt" href="#">
+    Build custom automation workflows that trigger on platform events and connect to thousands of other apps.
+  </Card>
+</CardGroup>
+
+## Connecting an integration
+
+<Steps>
+  <Step title="Go to Account Settings → Connected Apps">
+    Click your avatar in the top-right corner, select **Account Settings**, and then open the **Connected Apps** tab.
+  </Step>
+  <Step title="Browse available integrations">
+    Scroll through the list of available integrations or use the search field to find the service you want to connect.
+  </Step>
+  <Step title="Click Connect next to the desired service">
+    Find the integration card for your chosen service and click the **Connect** button on the right side of the card.
+  </Step>
+  <Step title="Authorize the connection in the pop-up window">
+    A pop-up window opens and takes you through the service's OAuth authorization flow. Sign in to the third-party service if prompted, review the requested permissions, and click **Authorize** to complete the handshake.
+  </Step>
+  <Step title="Configure integration-specific settings">
+    After authorization, a settings panel appears where you can configure options specific to that integration — such as which Slack channel to post to, which Google Drive folder to sync, or which Zapier trigger events to enable. Adjust these settings to match your workflow and click **Save**.
+  </Step>
+</Steps>
+
+## Managing and revoking access
+
+You can review all active integrations at any time from the **Connected Apps** tab in your account settings. Each integration entry shows the service name, the permissions granted, and the date it was connected — click the integration name to edit its configuration or update which channels and folders it has access to. To disconnect a service entirely, click **Revoke** next to its entry.
+
+<Warning>
+  Revoking an integration immediately stops all data syncing and invalidates the authorization token. Any automated workflows or channel notifications that relied on the connection will cease to function — you will need to reconnect and reconfigure the integration if you want to restore them.
+</Warning>

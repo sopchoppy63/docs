@@ -1,0 +1,88 @@
+{
+  "projectType": "saas",
+  "projectName": "Google",
+  "projectDescription": "A product documentation hub featuring user guides and specification sheets for a range of products.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "User Guides",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "user-guides/setup",
+              "user-guides/quick-start"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "user-guides/dashboard",
+              "user-guides/account-settings",
+              "user-guides/notifications",
+              "user-guides/integrations"
+            ]
+          },
+          {
+            "group": "How-To Guides",
+            "pages": [
+              "user-guides/how-to/getting-the-most",
+              "user-guides/how-to/advanced-usage",
+              "user-guides/how-to/collaboration",
+              "user-guides/how-to/data-export"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "user-guides/troubleshooting/common-issues",
+              "user-guides/troubleshooting/faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Specifications",
+        "groups": [
+          {
+            "group": "Product Specs",
+            "pages": [
+              "specifications/overview",
+              "specifications/technical-specifications",
+              "specifications/compatibility",
+              "specifications/performance"
+            ]
+          },
+          {
+            "group": "Standards & Compliance",
+            "pages": [
+              "specifications/compliance",
+              "specifications/certifications",
+              "specifications/safety"
+            ]
+          },
+          {
+            "group": "Release Notes",
+            "pages": [
+              "specifications/release-notes",
+              "specifications/changelog"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Step-by-step user guides for all products",
+    "Detailed technical specification sheets",
+    "Compatibility and compliance documentation",
+    "Troubleshooting and FAQ resources",
+    "Product release notes and changelog"
+  ],
+  "publicApiSurface": []
+}

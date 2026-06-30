@@ -1,0 +1,55 @@
+---
+title: "Performance Benchmarks and Metrics"
+sidebarTitle: "Performance"
+description: "Documented performance benchmarks, load capacity, response times, and throughput metrics for evaluating and monitoring your product's capabilities."
+---
+
+Performance benchmarks give you a measurable baseline for evaluating how the product behaves under typical and peak operating conditions. Use the figures on this page to set realistic expectations during planning, validate your deployment after go-live, and identify whether observed behaviour falls within normal parameters or signals a configuration or infrastructure issue.
+
+## Understanding performance metrics
+
+Before reviewing the benchmark table, familiarise yourself with the four core metrics used throughout this documentation:
+
+- **Latency** — The time elapsed between sending a request and receiving the first byte of a response. Lower values indicate a faster, more responsive system.
+- **Throughput** — The number of requests the system can successfully process per second. Higher values indicate greater capacity to handle concurrent workloads.
+- **Uptime** — The percentage of time the service is available and operational within a given period, expressed as a monthly or annual SLA commitment.
+- **Load capacity** — The maximum number of simultaneous users or sessions the system can support without degrading below acceptable performance thresholds.
+
+## Standard benchmarks
+
+The table below summarises the benchmarks measured under standard test conditions. Use these figures as reference points when evaluating your own deployment.
+
+| Metric | Typical Value | Notes |
+|---|---|---|
+| API Response Time | < 200 ms | Measured under normal load |
+| Page Load Time | < 2 s | CDN-optimised delivery |
+| Uptime SLA | 99.9% | Excludes scheduled maintenance windows |
+| Max Concurrent Users | 10,000 | Per deployment instance |
+| Data Export Speed | ~50 MB/min | Varies by file type and export format |
+
+<Note>
+  All benchmarks are measured in a controlled test environment using standardised workloads. Real-world performance depends on factors such as network conditions, hardware specifications, data volume, and concurrent usage patterns in your specific deployment.
+</Note>
+
+## Monitoring your performance
+
+Track live and historical performance metrics directly from your product dashboard by following these steps.
+
+<Steps>
+  <Step title="Log in to your dashboard">
+    Sign in to your account at the product's management portal using your credentials. Make sure your account has at least **Viewer** permissions on the target workspace.
+  </Step>
+  <Step title="Navigate to Usage & Performance">
+    From the left-hand navigation, go to **Settings**, then select **Usage & Performance**. The overview panel loads automatically with a summary of the current period.
+  </Step>
+  <Step title="Review metrics and graphs">
+    Examine the real-time metrics panel for live latency, throughput, and uptime figures. Switch between **1 hour**, **24 hours**, **7 days**, and **30 days** views using the time-range selector to analyse historical trends.
+  </Step>
+  <Step title="Configure performance alerts">
+    Select **Add Alert** to define a threshold for any metric — for example, API response time exceeding 500 ms. Choose a notification channel (email, Slack, or webhook) and save the alert rule to begin monitoring automatically.
+  </Step>
+</Steps>
+
+<Tip>
+  If you consistently observe performance below the benchmark values after ruling out local network issues, contact the support team with an export of your performance graphs. Include the time range and any recent configuration changes to help the team diagnose the issue faster.
+</Tip>
